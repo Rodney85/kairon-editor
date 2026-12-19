@@ -1,0 +1,7 @@
+whisper_model: small        # tiny | base | small | medium (slower, more accurate)
+encoder: auto               # auto = Intel Quick Sync if it works, else libx264
+fps: 30
+loudness: -14               # LUFS
+preview_height: 960         # long side of a preview, in pixels
+tail_hold: 0.7              # the held beat at the end, never an abrupt cut
+min_free_gb: 5

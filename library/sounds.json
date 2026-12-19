@@ -1,0 +1,432 @@
+[
+ {
+  "name": "whoosh-fs-127197-fast-simple-chop-5-aif",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/dave.des/sounds/127197/",
+  "by": "dave.des via Freesound (CC0; credit optional)",
+  "seconds": 0.48,
+  "peak": 0.121,
+  "db": -13.3,
+  "bright": 152
+ },
+ {
+  "name": "whoosh-fs-169867-swoosh",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/Halgrimm/sounds/169867/",
+  "by": "Halgrimm via Freesound (CC0; credit optional)",
+  "seconds": 2.136,
+  "peak": 0.998,
+  "db": -8.4,
+  "bright": 237
+ },
+ {
+  "name": "whoosh-fs-683101-quick-woosh",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/florianreichelt/sounds/683101/",
+  "by": "florianreichelt via Freesound (CC0; credit optional)",
+  "seconds": 0.282,
+  "peak": 0.032,
+  "db": -19.4,
+  "bright": 922
+ },
+ {
+  "name": "whoosh-fs393811",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+  "by": "deleted_user_6479820 via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.172,
+  "peak": 0.043,
+  "db": -11.1,
+  "bright": 1770
+ },
+ {
+  "name": "whoosh-fs810485",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/CVLTIV8R/sounds/810485/",
+  "by": "CVLTIV8R via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.591,
+  "peak": 0.023,
+  "db": -14.6,
+  "bright": 1587
+ },
+ {
+  "name": "whoosh-fs830856",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+  "by": "MeanRaccoon via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.4,
+  "peak": 0.098,
+  "db": -11.6,
+  "bright": 48
+ },
+ {
+  "name": "whoosh-fs-683096-woosh",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/florianreichelt/sounds/683096/",
+  "by": "florianreichelt via Freesound (CC0; credit optional)",
+  "seconds": 1.497,
+  "peak": 0.561,
+  "db": -12.5,
+  "bright": 109
+ },
+ {
+  "name": "whoosh-fs-816262-broomstick-whoosh-3-qui",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/Sadiquecat/sounds/816262/",
+  "by": "Sadiquecat via Freesound (CC0; credit optional)",
+  "seconds": 0.361,
+  "peak": 0.069,
+  "db": -6.4,
+  "bright": 31
+ },
+ {
+  "name": "whoosh-fs-702773-swipe-wav",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/LilMati/sounds/702773/",
+  "by": "LilMati via Freesound (CC0; credit optional)",
+  "seconds": 0.839,
+  "peak": 0.113,
+  "db": -14.5,
+  "bright": 4225
+ },
+ {
+  "name": "hit-fs524817",
+  "kind": "hit",
+  "source": "https://freesound.org/people/DeVern/sounds/524817/",
+  "by": "DeVern via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.749,
+  "peak": 0.041,
+  "db": -11.3,
+  "bright": 101
+ },
+ {
+  "name": "hit-fs745291",
+  "kind": "hit",
+  "source": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+  "by": "SamsterBirdies via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.263,
+  "peak": 0.01,
+  "db": -23.0,
+  "bright": 1342
+ },
+ {
+  "name": "hit-k-impact-impactsoft-heavy-000",
+  "kind": "hit",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "by": "Kenney (kenney.nl), CC0; credit optional",
+  "seconds": 0.529,
+  "peak": 0.009,
+  "db": -9.4,
+  "bright": 84
+ },
+ {
+  "name": "hit-k-impact-impactsoft-heavy-001",
+  "kind": "hit",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "by": "Kenney (kenney.nl), CC0; credit optional",
+  "seconds": 0.569,
+  "peak": 0.01,
+  "db": -9.1,
+  "bright": 78
+ },
+ {
+  "name": "hit-fs-177242-cinematic-impact",
+  "kind": "hit",
+  "source": "https://freesound.org/people/deleted_user_3277771/sounds/177242/",
+  "by": "deleted_user_3277771 via Freesound (CC0; credit optional)",
+  "seconds": 3.997,
+  "peak": 2.993,
+  "db": -13.1,
+  "bright": 231
+ },
+ {
+  "name": "hit-fs-222517-dramatic-hit",
+  "kind": "hit",
+  "source": "https://freesound.org/people/qubodup/sounds/222517/",
+  "by": "qubodup via Freesound (CC0; credit optional)",
+  "seconds": 3.978,
+  "peak": 0.319,
+  "db": -7.4,
+  "bright": 147
+ },
+ {
+  "name": "pop-fs-447910-plop",
+  "kind": "pop",
+  "source": "https://freesound.org/people/Breviceps/sounds/447910/",
+  "by": "Breviceps via Freesound (CC0; credit optional)",
+  "seconds": 0.243,
+  "peak": 0.009,
+  "db": -12.8,
+  "bright": 1313
+ },
+ {
+  "name": "pop-fs202230",
+  "kind": "pop",
+  "source": "https://freesound.org/people/deraj/sounds/202230/",
+  "by": "deraj via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.196,
+  "peak": 0.008,
+  "db": -10.9,
+  "bright": 1190
+ },
+ {
+  "name": "pop-fs323738",
+  "kind": "pop",
+  "source": "https://freesound.org/people/Reitanna/sounds/323738/",
+  "by": "Reitanna via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.081,
+  "peak": 0.03,
+  "db": -16.0,
+  "bright": 818
+ },
+ {
+  "name": "pop-fs527522",
+  "kind": "pop",
+  "source": "https://freesound.org/people/Narjara/sounds/527522/",
+  "by": "Narjara via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.095,
+  "peak": 0.008,
+  "db": -14.2,
+  "bright": 761
+ },
+ {
+  "name": "pop-fs-258269-mouth-pop",
+  "kind": "pop",
+  "source": "https://freesound.org/people/jcallison/sounds/258269/",
+  "by": "jcallison via Freesound (CC0; credit optional)",
+  "seconds": 0.262,
+  "peak": 0.008,
+  "db": -18.9,
+  "bright": 622
+ },
+ {
+  "name": "click-fs788933",
+  "kind": "click",
+  "source": "https://freesound.org/people/Mediasaur/sounds/788933/",
+  "by": "Mediasaur via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.125,
+  "peak": 0.011,
+  "db": -22.5,
+  "bright": 5917
+ },
+ {
+  "name": "click-k-interface-click-001",
+  "kind": "click",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "by": "Kenney (kenney.nl), CC0; credit optional",
+  "seconds": 0.097,
+  "peak": 0.008,
+  "db": -25.5,
+  "bright": 1495
+ },
+ {
+  "name": "click-k-interface-select-002",
+  "kind": "click",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "by": "Kenney (kenney.nl), CC0; credit optional",
+  "seconds": 0.04,
+  "peak": 0.008,
+  "db": -19.0,
+  "bright": 1179
+ },
+ {
+  "name": "click-k-interface-toggle-001",
+  "kind": "click",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "by": "Kenney (kenney.nl), CC0; credit optional",
+  "seconds": 0.101,
+  "peak": 0.008,
+  "db": -11.8,
+  "bright": 2017
+ },
+ {
+  "name": "tick-fs384187",
+  "kind": "tick",
+  "source": "https://freesound.org/people/malle99/sounds/384187/",
+  "by": "malle99 via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.077,
+  "peak": 0.03,
+  "db": -20.7,
+  "bright": 2609
+ },
+ {
+  "name": "tick-fs528561",
+  "kind": "tick",
+  "source": "https://freesound.org/people/Jummit/sounds/528561/",
+  "by": "Jummit via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.076,
+  "peak": 0.008,
+  "db": -16.2,
+  "bright": 2903
+ },
+ {
+  "name": "tick-fs721514",
+  "kind": "tick",
+  "source": "https://freesound.org/people/BaggoNotes/sounds/721514/",
+  "by": "BaggoNotes via Freesound (CC0; credit given voluntarily)",
+  "seconds": 0.022,
+  "peak": 0.008,
+  "db": -17.0,
+  "bright": 756
+ },
+ {
+  "name": "riser-fs-685256-riser-sound-effect-short",
+  "kind": "riser",
+  "source": "https://freesound.org/people/syntheffects/sounds/685256/",
+  "by": "syntheffects via Freesound (CC0; credit optional)",
+  "seconds": 2.459,
+  "peak": 2.22,
+  "db": -14.3,
+  "bright": 1287
+ },
+ {
+  "name": "riser-fs867126",
+  "kind": "riser",
+  "source": "https://freesound.org/people/Diim_1/sounds/867126/",
+  "by": "Diim_1 via Freesound (CC0; credit given voluntarily)",
+  "seconds": 2.018,
+  "peak": 1.051,
+  "db": -16.8,
+  "bright": 452
+ },
+ {
+  "name": "riser-fs-396160-scary-hits-risers-002",
+  "kind": "riser",
+  "source": "https://freesound.org/people/Xinematix/sounds/396160/",
+  "by": "Xinematix via Freesound (CC0; credit optional)",
+  "seconds": 5.978,
+  "peak": 3.23,
+  "db": -13.8,
+  "bright": 380
+ },
+ {
+  "name": "tape-fs-339521-vhs-rewind-forward-and-ej",
+  "kind": "tape",
+  "source": "https://freesound.org/people/lucaslima/sounds/339521/",
+  "by": "lucaslima via Freesound (CC0; credit optional)",
+  "seconds": 3.976,
+  "peak": 1.133,
+  "db": -18.2,
+  "bright": 1189
+ },
+ {
+  "name": "tape-fs-402451-fast-forward",
+  "kind": "tape",
+  "source": "https://freesound.org/people/plasterbrain/sounds/402451/",
+  "by": "plasterbrain via Freesound (CC0; credit optional)",
+  "seconds": 3.991,
+  "peak": 3.465,
+  "db": -15.0,
+  "bright": 869
+ },
+ {
+  "name": "typing-fs-447909-keyboard-typing",
+  "kind": "typing",
+  "source": "https://freesound.org/people/Breviceps/sounds/447909/",
+  "by": "Breviceps via Freesound (CC0; credit optional)",
+  "seconds": 3.799,
+  "peak": 3.024,
+  "db": -21.1,
+  "bright": 2821
+ },
+ {
+  "name": "typing-fs-323432-typing",
+  "kind": "typing",
+  "source": "https://freesound.org/people/Alivvie/sounds/323432/",
+  "by": "Alivvie via Freesound (CC0; credit optional)",
+  "seconds": 3.994,
+  "peak": 3.204,
+  "db": -13.4,
+  "bright": 149
+ },
+ {
+  "name": "room-fs-329533-room-tone-in-an-apartment",
+  "kind": "room",
+  "source": "https://freesound.org/people/leonelmail/sounds/329533/",
+  "by": "leonelmail via Freesound (CC0; credit optional)",
+  "seconds": 17.307,
+  "peak": 14.007,
+  "db": -16.8,
+  "bright": 24
+ },
+ {
+  "name": "room-fs-329569-roomtone-bedroom-yew",
+  "kind": "room",
+  "source": "https://freesound.org/people/leonelmail/sounds/329569/",
+  "by": "leonelmail via Freesound (CC0; credit optional)",
+  "seconds": 20.0,
+  "peak": 4.208,
+  "db": -27.7,
+  "bright": 447
+ },
+ {
+  "name": "room-fs-426767-apartment-room-tone-wav",
+  "kind": "room",
+  "source": "https://freesound.org/people/cMilan/sounds/426767/",
+  "by": "cMilan via Freesound (CC0; credit optional)",
+  "seconds": 20.0,
+  "peak": 18.87,
+  "db": -24.1,
+  "bright": 125
+ },
+ {
+  "name": "whoosh-main",
+  "kind": "whoosh",
+  "source": "https://freesound.org/people/qubodup/sounds/60013/",
+  "by": "qubodup via Freesound (CC0)",
+  "seconds": 0.426,
+  "peak": 0.087,
+  "db": -14.6,
+  "bright": 378
+ },
+ {
+  "name": "hit-main",
+  "kind": "hit",
+  "source": "https://freesound.org/people/peoplearehappy/sounds/841274/",
+  "by": "peoplearehappy via Freesound (CC0)",
+  "seconds": 0.273,
+  "peak": 0.057,
+  "db": -6.4,
+  "bright": 66
+ },
+ {
+  "name": "pop-main",
+  "kind": "pop",
+  "source": "https://freesound.org/people/ethernel0/sounds/776016/",
+  "by": "ethernel0 via Freesound (CC0)",
+  "seconds": 0.116,
+  "peak": 0.008,
+  "db": -14.7,
+  "bright": 944
+ },
+ {
+  "name": "riser-main",
+  "kind": "riser",
+  "source": "https://freesound.org/people/BeaconStudio/sounds/859482/",
+  "by": "BeaconStudio via Freesound (CC0)",
+  "seconds": 2.014,
+  "peak": 1.942,
+  "db": -9.4,
+  "bright": 166
+ },
+ {
+  "name": "tick-main",
+  "kind": "tick",
+  "source": "https://freesound.org/people/Squirrel_404/sounds/683048/",
+  "by": "Squirrel_404 via Freesound (CC0)",
+  "seconds": 0.024,
+  "peak": 0.008,
+  "db": -23.6,
+  "bright": 6324
+ },
+ {
+  "name": "click-main",
+  "kind": "click",
+  "source": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+  "by": "adh.dreaming via Freesound (CC0)",
+  "seconds": 0.092,
+  "peak": 0.008,
+  "db": -25.0,
+  "bright": 4181
+ }
+]

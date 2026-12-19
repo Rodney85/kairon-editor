@@ -1,0 +1,24 @@
+# Passwords and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Your own work: footage, edits, taste notes, studied references. Never uploaded.
+projects/
+
+# Installed by setup.sh
+.runtime/
+node_modules/
+
+# Music may be used in videos but not handed out as files: setup.sh downloads it
+library/music/
+# The old generated sounds, no longer used
+library/synthetic/
+
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# Which service makes AI footage. Costs credits: always ask before a batch.
+active: flow              # flow | higgsfield | weavy
+services:
+  flow: {tools: "mcp__flow__*", ready: true}
+  higgsfield: {tools: "mcp__claude_ai_Higgsfield__*", ready: false, note: "connector is there but not signed in"}
+  weavy: {tools: "", ready: false, note: "not connected yet"}
